@@ -7,7 +7,6 @@ import {
   Video,
   Monitor,
   Mic,
-  Mail,
   Calendar,
   Clock,
   TrendingUp,

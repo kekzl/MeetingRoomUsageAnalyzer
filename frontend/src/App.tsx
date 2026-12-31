@@ -1,9 +1,8 @@
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import {
   LayoutDashboard,
   Building2,
   BarChart3,
-  Calendar,
   RefreshCw
 } from 'lucide-react';
 import Dashboard from './components/Dashboard';
